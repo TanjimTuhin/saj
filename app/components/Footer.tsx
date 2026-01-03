@@ -11,7 +11,7 @@ export default function Footer() {
           <h4 className="font-bold text-gray-900 mb-4 font-serif">Need Help?</h4>
           <ul className="space-y-2 text-sm text-gray-600">
             <li><Link href="#" className="hover:text-primary">Contact Us</Link></li>
-            <li>Call: +8801xxxxxxxxx</li>
+            <li>Call: +880 1718 089246</li>
             <li>Email: support@saj-beauty.com</li>
           </ul>
         </div>
