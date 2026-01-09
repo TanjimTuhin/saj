@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   description: "Saj Beauty - 100% Authentic Cosmetics, Skincare, and Beauty Products.",
 };
 
+import { CartProvider } from "./context/CartContext";
+import CartSidebar from "./components/CartSidebar";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -32,12 +35,15 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} ${playfair.variable} antialiased flex flex-col min-h-screen`}
       >
-        <Header />
-        <main className="flex-grow">
+        <CartProvider>
+          <Header />
+          <CartSidebar />
+          <main className="flex-grow pb-20 md:pb-0">
             {children}
-        </main>
-        <Footer />
-        <MobileNav />
+          </main>
+          <Footer />
+          <MobileNav />
+        </CartProvider>
       </body>
     </html>
   );
